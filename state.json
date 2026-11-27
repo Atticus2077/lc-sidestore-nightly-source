@@ -2,14 +2,14 @@
   "upstream": "LiveContainer/LiveContainer",
   "tag": "nightly",
   "asset": "LiveContainer+SideStore.ipa",
-  "lastFingerprint": "b0f53e8934df325970e9b6ff52932a43b585c424:772251347:2026-11-20T15:07:24Z:23997201",
-  "upstreamCommit": "b0f53e8934df325970e9b6ff52932a43b585c424",
-  "upstreamAssetId": 772251347,
-  "upstreamAssetUpdatedAt": "2026-11-20T15:07:24Z",
-  "upstreamSHA256": "d520ae1003f21afa1c38004dfd760b1b305b4df4b63ff54fb6859e836a6f5088",
-  "patchedSHA256": "b6378a04d493756d8704200ad4b3d28b0a583d3c1768956cea773f274e75997c",
+  "lastFingerprint": "f7965ef83fe281f008de180c2ac4a90f093451f9:799719808:2026-11-27T08:54:40Z:23997759",
+  "upstreamCommit": "f7965ef83fe281f008de180c2ac4a90f093451f9",
+  "upstreamAssetId": 799719808,
+  "upstreamAssetUpdatedAt": "2026-11-27T08:54:40Z",
+  "upstreamSHA256": "9cc00834bc7256e8f8c1923dfaf01e8aafa8d8338188378268fd82b07ad90027",
+  "patchedSHA256": "83a5aaf73d281c3b35117c161e0b9743eb9d7f8933baa6db1f799ab52cb99e8d",
   "marketingVersion": "3.8.14",
-  "buildVersion": "20261120150724",
-  "releaseTag": "nightly-b0f53e8-20261120150724",
-  "size": 23994804
+  "buildVersion": "20261127085440",
+  "releaseTag": "nightly-f7965ef-20261127085440",
+  "size": 23995354
 }

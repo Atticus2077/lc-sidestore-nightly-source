@@ -17,12 +17,22 @@
       "tintColor": "#0784FC",
       "category": "utilities",
       "version": "3.8.14",
-      "buildVersion": "20261120150724",
-      "versionDate": "2026-11-20T15:07:24Z",
-      "versionDescription": "Official LC+SS nightly mirror of LiveContainer/LiveContainer commit b0f53e8. Only CFBundleVersion was changed to 20261120150724 so SideStore can detect nightly updates. Upstream SHA-256: d520ae1003f21afa1c38004dfd760b1b305b4df4b63ff54fb6859e836a6f5088.",
-      "downloadURL": "https://github.com/Atticus2077/lc-sidestore-nightly-source/releases/download/nightly-b0f53e8-20261120150724/LiveContainer%2BSideStore.ipa",
-      "size": 23994804,
+      "buildVersion": "20261127085440",
+      "versionDate": "2026-11-27T08:54:40Z",
+      "versionDescription": "Official LC+SS nightly mirror of LiveContainer/LiveContainer commit f7965ef. Only CFBundleVersion was changed to 20261127085440 so SideStore can detect nightly updates. Upstream SHA-256: 9cc00834bc7256e8f8c1923dfaf01e8aafa8d8338188378268fd82b07ad90027.",
+      "downloadURL": "https://github.com/Atticus2077/lc-sidestore-nightly-source/releases/download/nightly-f7965ef-20261127085440/LiveContainer%2BSideStore.ipa",
+      "size": 23995354,
       "versions": [
+        {
+          "version": "3.8.14",
+          "buildVersion": "20261127085440",
+          "date": "2026-11-27T08:54:40Z",
+          "localizedDescription": "Official LC+SS nightly mirror of LiveContainer/LiveContainer commit f7965ef. Only CFBundleVersion was changed to 20261127085440 so SideStore can detect nightly updates. Upstream SHA-256: 9cc00834bc7256e8f8c1923dfaf01e8aafa8d8338188378268fd82b07ad90027.",
+          "downloadURL": "https://github.com/Atticus2077/lc-sidestore-nightly-source/releases/download/nightly-f7965ef-20261127085440/LiveContainer%2BSideStore.ipa",
+          "size": 23995354,
+          "sha256": "83a5aaf73d281c3b35117c161e0b9743eb9d7f8933baa6db1f799ab52cb99e8d",
+          "minOSVersion": "15.0"
+        },
         {
           "version": "3.8.14",
           "buildVersion": "20261120150724",
